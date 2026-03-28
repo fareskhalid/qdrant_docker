@@ -1,0 +1,13 @@
+# Environment variables - Never commit
+.env
+.env.local
+.env.*.local
+
+# Docker volumes
+qdrant_storage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
